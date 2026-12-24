@@ -20,7 +20,7 @@ Artifacts resolve from [maven.wocommunity.org](https://maven.wocommunity.org/con
 
 ```bash
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home
-cd ~/Dev/eclipse-workspaces/wopatched-7.5-examples
+cd ~/Dev/repos/womodular-examples
 mvn clean install -DskipTests
 ```
 
