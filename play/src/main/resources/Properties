@@ -1,0 +1,51 @@
+#========================================================================
+# OGNL
+#========================================================================
+ognl.helperFunctions=true
+ognl.inlineBindings=true
+
+#========================================================================
+# Misc
+#========================================================================
+er.extensions.stackTrace.cleanup=true
+
+#========================================================================
+# EOF
+#========================================================================
+er.extensions.ERXEC.safeLocking=true
+er.extensions.ERXEC.useSharedEditingContext=false
+er.extensions.ERXEnterpriseObject.applyRestrictingQualifierOnInsert=true
+er.extensions.ERXEnterpriseObject.updateInverseRelationships=true
+#dbConnectURLGLOBAL=
+#dbConnectUserGLOBAL=
+#dbConnectPasswordGLOBAL=
+
+#========================================================================
+# Migrations
+#========================================================================
+#er.migration.migrateAtStartup=true
+#er.migration.createTablesIfNecessary=true
+#er.migration.modelNames=YourModel
+
+#========================================================================
+# Misc Components
+#========================================================================
+#er.extensions.ERXWOForm.multipleSubmitDefault=true
+#er.extensions.ERXWORepetition.checkHashCodes=true
+#er.extensions.ERXWORepetition.raiseOnUnmatchedObject=true
+#er.extensions.ERXWORepetition.eoSupport=true
+#er.component.clickToOpen=true
+#wolips.password=wo
+
+#========================================================================
+# ERJavaMail
+#========================================================================
+er.javamail.centralize=true
+er.javamail.adminEmail=admin@yourhost.com
+er.javamail.debugEnabled=false
+er.javamail.milliSecondsWaitIfSenderOverflowed=6000
+er.javamail.smtpHost=your.smtpserver.com
+er.javamail.smtpAuth=false
+#er.javamail.smtpUser=
+#er.javamail.smtpPassword=
+

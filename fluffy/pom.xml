@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>demo.webapps</groupId>
+        <artifactId>webapps</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>fluffy</artifactId>
+    <packaging>woapplication</packaging>
+    <name>fluffy WebObjects Application</name>
+
+    <build>
+        <finalName>${project.artifactId}</finalName>
+        <sourceDirectory>Sources</sourceDirectory>
+        <resources>
+            <resource>
+                <directory>Resources</directory>
+            </resource>
+        </resources>
+        <plugins>
+            <plugin>
+                <groupId>is.rebbi</groupId>
+                <artifactId>vermilingua-maven-plugin</artifactId>
+                <configuration>
+                    <woresourcesPath>Resources</woresourcesPath>
+                    <componentsPath>Components</componentsPath>
+                    <webserverResourcesPath>WebServerResources</webserverResourcesPath>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.wocommunity.wonder.core</groupId>
+            <artifactId>erextensions</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.github.wocommunity.wonder.core</groupId>
+            <artifactId>erprototypes</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.github.wocommunity.wonder.core</groupId>
+            <artifactId>WOOgnl</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>is.rebbi</groupId>
+            <artifactId>wo-adaptor-jetty</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-slf4j2-impl</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+        </dependency>
+    </dependencies>
+</project>

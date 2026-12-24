@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>demo.webapps</groupId>
+        <artifactId>webapps</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>play</artifactId>
+    <packaging>woapplication</packaging>
+    <name>play WebObjects Application</name>
+
+    <build>
+        <finalName>${project.artifactId}</finalName>
+        <plugins>
+            <plugin>
+                <groupId>is.rebbi</groupId>
+                <artifactId>vermilingua-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.wocommunity.wonder.core</groupId>
+            <artifactId>erextensions</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.github.wocommunity.wonder.core</groupId>
+            <artifactId>erprototypes</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>is.rebbi</groupId>
+            <artifactId>parsley</artifactId>
+            <exclusions>
+                <exclusion>
+                    <groupId>com.webobjects</groupId>
+                    <artifactId>JavaFoundation</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>com.webobjects</groupId>
+                    <artifactId>JavaWebObjects</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>io.github.wocommunity.wonder.woadaptors</groupId>
+            <artifactId>vertxwoadaptor</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-slf4j2-impl</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+        </dependency>
+    </dependencies>
+</project>

@@ -1,0 +1,4 @@
+BirthDateField: WOTextField {
+	value = localDate;
+	formatter = localDateFormats.format_MM_dd_yyyy;
+}
